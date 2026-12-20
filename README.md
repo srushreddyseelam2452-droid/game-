@@ -2,8 +2,8 @@
 
 A fast, browser-based arcade campaign where you guide a tiny ember through three dangerous star systems. Collect Ember Stars, manage fuel, dodge hunter ships and drifting rocks, and clear 20 increasingly difficult levels.
 
-[![Play Spark: Star Run](https://img.shields.io/badge/PLAY-LIVE%20GAME-ff8a1f?style=for-the-badge)](https://glittering-paprenjak-dda6c1.netlify.app/)
-[![GitHub Repository](https://img.shields.io/badge/GITHUB-SOURCE-171515?style=for-the-badge&logo=github)](https://github.com/mudavathsanthosh610/spark-star-run)
+
+
 
 ## Live Demo
 
