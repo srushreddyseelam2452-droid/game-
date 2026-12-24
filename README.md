@@ -7,8 +7,7 @@ A fast, browser-based arcade campaign where you guide a tiny ember through three
 
 ## Live Demo
 
-**Play now:** sunsmith.netlify.app
-
+**Play now:** https://sunsmith.netlify.app/
 The game runs directly in a modern desktop or mobile browser with no download or installation required.
 
 ## Campaign
